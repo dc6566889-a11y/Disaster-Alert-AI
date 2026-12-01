@@ -1,0 +1,6 @@
+{
+  "name": "Disaster Alert AI",
+  "description": "Intelligent multilingual disaster emergency assistant in Hindi, English, and Hinglish with AI voice guidance and India emergency helpline 112 safety protocols.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
